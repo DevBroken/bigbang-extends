@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-30T00:00:00Z",
+  "extensions": [
+    {
+      "slug": "seo-audit",
+      "name": "Auditor SEO",
+      "type": "plugin",
+      "version": "1.0.0",
+      "summary": "Inspector de meta-tags para todas las plantillas públicas. Se administra desde /admin/extensions/manage/seo-audit.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/seo-audit.zip",
+      "sha256": "fbcee16612a2519266c2a231c21a722cb366a85217159636b57e4ce4ef6670c4",
+      "size": 4525,
+      "changelog": "Versión inicial: menú y página de administración, hook head_meta sin inyección de etiquetas."
+    }
+  ]
+}

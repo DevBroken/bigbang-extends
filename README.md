@@ -6,11 +6,12 @@ Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBro
 
 | Carpeta | Contenido |
 |---|---|
+| `catalog.json` | Índice de extensiones disponibles |
 | `plugins/` | `seo-audit.zip` — Auditor SEO v1.0.0 |
 | `pages/` | Vacía, preparada para paquetes de página |
 | `mods/` | Vacía, preparada para paquetes de mod |
 
-El catálogo (`catalog.json`) y la tienda dentro de BigBang están pendientes; por ahora las extensiones se instalan subiendo el ZIP desde `/admin/plugins`, `/admin/pages` o `/admin/mods`.
+La tienda dentro de BigBang está en construcción; por ahora las extensiones también se instalan subiendo el ZIP desde `/admin/plugins`, `/admin/pages` o `/admin/mods`.
 
 ## Formato de un paquete
 
@@ -46,9 +47,9 @@ El manifiesto define `name`, `slug`, `description`, `version`, `author`, `type` 
 6. Agregar/actualizar la entrada en `catalog.json` con la versión y el hash.
 7. Para versiones estables, crear un tag `vX.Y.Z` y apuntar el catálogo a ese tag, nunca a `main`.
 
-## Formato del catálogo (próximo paso)
+## Formato del catálogo
 
-`catalog.json` en la raíz será consumido por BigBang para mostrar las extensiones disponibles y detectar actualizaciones:
+`catalog.json` en la raíz es consumido por BigBang para mostrar las extensiones disponibles y detectar actualizaciones:
 
 ```json
 {
