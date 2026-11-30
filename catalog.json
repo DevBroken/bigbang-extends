@@ -16,6 +16,21 @@
       "sha256": "fbcee16612a2519266c2a231c21a722cb366a85217159636b57e4ce4ef6670c4",
       "size": 4525,
       "changelog": "Versión inicial: menú y página de administración, hook head_meta sin inyección de etiquetas."
+    },
+    {
+      "slug": "youtube",
+      "name": "BigBang Tube",
+      "type": "theme",
+      "version": "1.0.0",
+      "summary": "Tema hijo de default con barra superior, rail de navegación, chips de categorías y tarjetas con miniatura estilo parrilla de videos.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/themes/youtube.zip",
+      "sha256": "b3dcebe4314ebbe3cc38213e7a00efd7d9a3cba8546aa0a7fe29ca73c689663e",
+      "size": 15188,
+      "changelog": "Primera versión: home, vista de post con aside y perfil de canal, claro y oscuro."
     }
   ]
 }

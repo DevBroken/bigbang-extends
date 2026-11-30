@@ -8,6 +8,7 @@ Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBro
 |---|---|
 | `catalog.json` | Índice de extensiones disponibles |
 | `plugins/` | `seo-audit.zip` — Auditor SEO v1.0.0 |
+| `themes/` | `youtube.zip` — BigBang Tube v1.0.0 |
 | `pages/` | Vacía, preparada para paquetes de página |
 | `mods/` | Vacía, preparada para paquetes de mod |
 
@@ -33,7 +34,7 @@ Manifiestos según el tipo:
 | Plugin | `plugin.json` |
 | Mod | `mod.json` |
 | Página | `page.json` |
-| Tema | `theme.json` (planeado; agregar carpeta `themes/`) |
+| Tema | `.theme.json` (carpeta `themes/`) |
 
 El manifiesto define `name`, `slug`, `description`, `version`, `author`, `type` y los hooks que registra.
 
