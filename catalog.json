@@ -76,6 +76,21 @@
       "sha256": "9a90cb098af47d09c1c9b36d3a499015008a26a9867980267338dda0055cf752",
       "size": 4576,
       "changelog": "Versión inicial: tres espacios publicitarios con URL, imagen y enlace sponsored, panel con CSRF."
+    },
+    {
+      "slug": "privacy-center",
+      "name": "Centro de Privacidad",
+      "type": "page",
+      "version": "1.0.0",
+      "summary": "Panel para exportar tus datos y solicitar el borrado de tu cuenta (RGPD).",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/pages/privacy-center.zip",
+      "sha256": "28f10af66e5988b7869d3de8bf0e702438cf79a0e692efdd9de0a29b080e55ed",
+      "size": 4134,
+      "changelog": "Versión inicial: panel de privacidad, exportación JSON de datos y solicitud de borrado de cuenta."
     }
   ]
 }

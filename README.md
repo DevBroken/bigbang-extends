@@ -11,6 +11,7 @@ Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBro
  - BigBang Tube v1.0.0 (youtube.zip)
 
 ## Pages/
+ - Centro de Privacidad v1.0.0 (privacy-center.zip)
 
 ## Mods/
  - Ad Slots v1.0.0 (ad-slots.zip)
