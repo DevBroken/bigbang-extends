@@ -5,6 +5,7 @@ Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBro
 ## Plugins/
  - Auditor SEO v1.0.0 (seo-audit.zip)
  - Consentimiento de cookies v1.0.0 (cookie-consent.zip)
+ - Security Headers Plus v1.0.0 (security-headers-plus.zip)
 
 ## Themes/
  - BigBang Tube v1.0.0 (youtube.zip)

@@ -33,6 +33,21 @@
       "changelog": "Versión inicial: banner por categorías, panel con CSRF, caducidad configurable y api de consentimiento."
     },
     {
+      "slug": "security-headers-plus",
+      "name": "Security Headers Plus",
+      "type": "plugin",
+      "version": "1.0.0",
+      "summary": "CSP editable, Referrer-Policy, nosniff, redirección HTTPS y generador de snippet para HSTS, COOP y COEP.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/security-headers-plus.zip",
+      "sha256": "c4bbd524850b6d9fcaa03b84747581468a5314779a81f442fb4b42a3c7b2c76f",
+      "size": 6628,
+      "changelog": "Versión inicial: meta-CSP configurable, redirect HTTPS y snippet de servidor para HSTS, COOP y COEP."
+    },
+    {
       "slug": "youtube",
       "name": "BigBang Tube",
       "type": "theme",
