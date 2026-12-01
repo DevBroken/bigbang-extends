@@ -88,8 +88,8 @@
         "php": ">=8.3"
       },
       "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/pages/privacy-center.zip",
-      "sha256": "28f10af66e5988b7869d3de8bf0e702438cf79a0e692efdd9de0a29b080e55ed",
-      "size": 4134,
+      "sha256": "f3653a483a28ef09889563f2761078564a5252970856df9ca43d79fe8f6118d1",
+      "size": 3971,
       "changelog": "Versión inicial: panel de privacidad, exportación JSON de datos y solicitud de borrado de cuenta."
     }
   ]
