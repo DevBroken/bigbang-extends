@@ -6,16 +6,16 @@
       "slug": "seo-audit",
       "name": "Auditor SEO",
       "type": "plugin",
-      "version": "1.0.0",
-      "summary": "Inspector de meta-tags para todas las plantillas públicas. Se administra desde /admin/extensions/manage/seo-audit.",
+      "version": "1.1.0",
+      "summary": "Auditor SEO que valida longitud, contexto, H1, idioma, viewport, datos estructurados e imágenes con alt, además de meta-tags y tarjetas sociales.",
       "requires": {
         "bigbang": ">=1.0",
         "php": ">=8.3"
       },
       "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/seo-audit.zip",
-      "sha256": "fbcee16612a2519266c2a231c21a722cb366a85217159636b57e4ce4ef6670c4",
-      "size": 4525,
-      "changelog": "Versión inicial: menú y página de administración, hook head_meta sin inyección de etiquetas."
+      "sha256": "c61cdbb8f356a8ab60ee0d232d2c4a201c7a4d32dd9638de8714abe0860b99c3",
+      "size": 8592,
+      "changelog": "v1.1.0: validación de calidad (title 50-60, descripción 150-160, H1, idioma, viewport, JSON-LD y alt), análisis de HTML pegado y panel sin cards anidadas."
     },
     {
       "slug": "cookie-consent",
