@@ -1,18 +1,19 @@
-# BigBang Extends
+# Catalogo
 
-Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBroken/BigBang): páginas, mods y plugins instalables desde el panel de administración.
+Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBroken/BigBang): páginas, mods, plugins y themes instalables desde el panel de administración.
 
-## Estado actual
+## Plugins/
+ - Auditor SEO v1.0.0 (seo-audit.zip)
+ - Consentimiento de cookies v1.0.0 (cookie-consent.zip)
 
-| Carpeta | Contenido |
-|---|---|
-| `catalog.json` | Índice de extensiones disponibles |
-| `plugins/` | `seo-audit.zip` — Auditor SEO v1.0.0 |
-| `themes/` | `youtube.zip` — BigBang Tube v1.0.0 |
-| `pages/` | Vacía, preparada para paquetes de página |
-| `mods/` | Vacía, preparada para paquetes de mod |
+## Themes/
+ - BigBang Tube v1.0.0 (youtube.zip)
 
-La tienda dentro de BigBang está en construcción; por ahora las extensiones también se instalan subiendo el ZIP desde `/admin/plugins`, `/admin/pages` o `/admin/mods`.
+## Pages/
+
+## Mods/
+
+`catalog.json` es el índice de extensiones disponibles. La tienda dentro de BigBang está en construcción; por ahora las extensiones también se instalan subiendo el ZIP desde `/admin/plugins`, `/admin/pages` o `/admin/mods`.
 
 ## Formato de un paquete
 
