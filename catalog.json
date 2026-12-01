@@ -61,6 +61,21 @@
       "sha256": "b3dcebe4314ebbe3cc38213e7a00efd7d9a3cba8546aa0a7fe29ca73c689663e",
       "size": 15188,
       "changelog": "Primera versión: home, vista de post con aside y perfil de canal, claro y oscuro."
+    },
+    {
+      "slug": "ad-slots",
+      "name": "Ad Slots",
+      "type": "mod",
+      "version": "1.0.0",
+      "summary": "Espacios publicitarios configurables en las barras laterales de home, posts y perfil, con enlaces rel=sponsored.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/mods/ad-slots.zip",
+      "sha256": "9a90cb098af47d09c1c9b36d3a499015008a26a9867980267338dda0055cf752",
+      "size": 4576,
+      "changelog": "Versión inicial: tres espacios publicitarios con URL, imagen y enlace sponsored, panel con CSRF."
     }
   ]
 }

@@ -13,6 +13,7 @@ Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBro
 ## Pages/
 
 ## Mods/
+ - Ad Slots v1.0.0 (ad-slots.zip)
 
 `catalog.json` es el índice de extensiones disponibles. La tienda dentro de BigBang está en construcción; por ahora las extensiones también se instalan subiendo el ZIP desde `/admin/plugins`, `/admin/pages` o `/admin/mods`.
 
