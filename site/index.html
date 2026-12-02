@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+<script src="./assets/js/app.js" defer></script>
+<title>BigBang - Extends</title>
+</head>
+<body class="bg-1 fg-1">
+
+    <main>
+        <header class="mb-4 bg-1 border-bottom border-secondary">
+            <h1 class="text-center py-5 d-block fg-1">BigBang - Extends</h1>
+            <nav class="navbar navbar-light md:navbar-expand sticky-top">
+                <div class="container-fluid">
+                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                    </button>
+                    <dialog class="drawer drawer-end bg-1 fg-1 shadow-lg" id="navbarNav" aria-labelledby="navbarNavLabel">
+                        <div class="drawer-header border-bottom border-secondary">
+                            <h5 class="drawer-title fw-bold fg-1" id="navbarNavLabel">Menu</h5>
+                            <button type="button" class="btn-close btn-outline theme-inverse" data-bs-dismiss="drawer" aria-label="Cerrar">×</button>
+                        </div>
+                        <div class="drawer-body">
+                            <ul class="navbar-nav">
+                                <li class="nav-item"><a class="nav-link active fw-semibold fg-1" aria-current="page" href="/" data-link>Inicio</a></li>
+                                <li class="nav-item"><a class="nav-link fg-2" href="/mods" data-link>Mods</a></li>
+                                <li class="nav-item"><a class="nav-link fg-2" href="/pages" data-link>Pages</a></li>
+                                <li class="nav-item"><a class="nav-link fg-2" href="/plugins" data-link>Plugins</a></li>
+                            </ul>
+                        </div>
+                    </dialog>
+                </div>
+            </nav>
+        </header>
+        <section class="lg:container">
+            <div id="load-page-filter" class="my-5 rounded">
+                <div class="py-12 text-center border-0 d-flex justify-content-center align-items-center gap-4 flex-column">
+                    <div class="spinner-border theme-primary" style="width: 3rem; height: 3rem;" role="status">
+                        <span class="visually-hidden">Loading…</span>
+                    </div>
+                    <h2>Cargando contenido</h2>
+                </div>
+            </div>
+        </section>
+        <footer class="py-5 bg-1">
+            <div class="container">
+                <div class="grid grid-cols-1 md:grid-cols-3">
+                    <div class="footer-item">
+                        <h4>BigBang</h4>
+                        <ul class="list-unstyled">
+                            <li class="d-block py-2"><a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://github.com/DevBroken/BigBang/">Repositorio</a></li>
+                            <li class="d-block py-2"><a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://github.com/DevBroken/BigBang/wiki">Documentación</a></li>
+                            <li class="d-block py-2"><a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://bigbang.infinityfree.me/">Demo</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-item">
+                        <h4>Proyectos</h4>
+                        <ul class="list-unstyled">
+                            <li class="d-block py-2"><a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://github.com/DevBroken/PHPost-LTS/">PHPost LTS</a></li>
+                            <li class="d-block py-2"><a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://github.com/DevBroken/PHPost-subversion-v3">PHPost subversion v3</a></li>
+                            <li class="d-block py-2"><a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://github.com/DevBroken/ZCodeV4">ZCode V4</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-item">
+                        <h4>Contactamé</h4>
+                        <ul class="list-unstyled">
+                            <li class="d-block py-2">Por <a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="mailto:devbrokenar@gmail.com">Correo</a></li>
+                            <li class="d-block py-2">Servidor de <a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://discord.gg/StWZtrt2DE">Discord</a></li>
+                            <li class="d-block py-2">En <a class="fw-semibold underline-offset-2 underline-opacity-20 hover:underline-opacity-100" href="https://forobeta.com/members/miguel92.204566/">ForoBeta</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="d-block text-center py-3 text-sm text-uppercase">copyright &copy; 2026 - BigBang</p>
+            </div>
+        </footer>
+
+        <!-- Dialog de detalle compartido por todas las páginas -->
+        <dialog class="dialog" id="extensionDialog">
+            <form method="dialog" class="dialog-content rounded-3 bg-1 shadow-lg" style="max-width: 700px; width: 90%; max-height: 90vh; overflow-y: auto; margin: auto;">
+                <div class="dialog-header pb-3">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <span id="dialogBadge" class="badge mb-2"></span>
+                            <h5 class="dialog-title fw-bold fg-1" id="dialogTitle">Título</h5>
+                            <div class="d-flex gap-2 align-items-center fg-2 small">
+                                <span id="dialogType">Tipo</span>
+                                <span class="badge bg-1 border border-secondary fg-1">v<span id="dialogVersion">0.0.0</span></span>
+                            </div>
+                        </div>
+                        <button type="button" class="btn-close btn-outline theme-inverse" data-dialog-close aria-label="Cerrar">×</button>
+                    </div>
+                </div>
+                <div class="dialog-body">
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <div class="small fg-3">Requisitos</div>
+                            <div id="dialogRequires" class="fw-medium">-</div>
+                        </div>
+                        <div class="col-6">
+                            <div class="small fg-3">Peso</div>
+                            <div id="dialogSize" class="fw-medium">-</div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="small fg-3">SHA-256</div>
+                        <div class="d-flex align-items-center gap-2">
+                            <code id="dialogSha" class="small flex-fill text-truncate fg-1">-</code>
+                            <a href="#" id="dialogCopySha" class="btn-outline theme-inverse btn-sm" data-dialog-close>Copiar</a>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="small fg-3">Descarga</div>
+                        <a href="#" id="dialogZip" class="d-flex align-items-center text-decoration-none fg-1">
+                            <span class="badge bg-1 border border-secondary fg-1 me-2">ZIP</span>
+                            <span id="dialogZipText" class="fw-medium">archivo.zip</span>
+                        </a>
+                    </div>
+                    <div class="mb-3">
+                        <div class="small fg-3">Cambios</div>
+                        <div class="bg-1 border border-secondary rounded p-2 small" id="dialogChangelog" style="white-space: pre-wrap; max-height: 200px; overflow-y: auto;">Sin changelog disponible.</div>
+                    </div>
+                </div>
+                <div class="dialog-footer pt-3 border-top border-secondary">
+                    <button type="button" class="btn-outline theme-inverse" data-dialog-close>Cerrar</button>
+                    <a href="#" id="dialogDownload" class="btn-solid theme-success">Descargar ZIP</a>
+                </div>
+            </form>
+        </dialog>
+    </main>
+</body>
+</html>
