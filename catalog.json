@@ -48,6 +48,21 @@
       "changelog": "Versión inicial: meta-CSP configurable, redirect HTTPS y snippet de servidor para HSTS, COOP y COEP."
     },
     {
+      "slug": "json-ld-schema",
+      "name": "JSON-LD Schema",
+      "type": "plugin",
+      "version": "1.0.0",
+      "summary": "Datos estructurados WebSite y BreadcrumbList en un unico bloque con @graph, sin duplicar el Article del tema.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/json-ld-schema.zip",
+      "sha256": "3623e26e52796581ae32598796b50d7bf29de7d5c982518167fcef4ec6b3d646",
+      "size": 4498,
+      "changelog": "Versión inicial: esquemas WebSite y BreadcrumbList en un solo script con @graph, panel con CSRF."
+    },
+    {
       "slug": "youtube",
       "name": "BigBang Tube",
       "type": "theme",
