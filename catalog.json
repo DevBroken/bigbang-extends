@@ -1,96 +1,96 @@
 {
-    "version": 1,
-    "updated_at": "2026-12-01T00:00:00Z",
-    "extensions": [
-        {
-            "slug": "seo-audit",
-            "name": "Auditor SEO",
-            "type": "plugin",
-            "version": "1.1.0",
-            "summary": "Auditor SEO que valida longitud, contexto, H1, idioma, viewport, datos estructurados e imágenes con alt, además de meta-tags y tarjetas sociales.",
-            "requires": {
-                "bigbang": ">=1.0",
-                "php": ">=8.3"
-            },
-            "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/seo-audit.zip",
-            "sha256": "c61cdbb8f356a8ab60ee0d232d2c4a201c7a4d32dd9638de8714abe0860b99c3",
-            "size": 8592,
-            "changelog": "v1.1.0: validación de calidad (title 50-60, descripción 150-160, H1, idioma, viewport, JSON-LD y alt), análisis de HTML pegado y panel sin cards anidadas."
-        },
-        {
-            "slug": "cookie-consent",
-            "name": "Consentimiento de cookies",
-            "type": "plugin",
-            "version": "1.1.0",
-            "summary": "Banner de consentimiento por categorías con panel de ajustes y evento bb:cookie-consent para scripts de terceros.",
-            "requires": {
-                "bigbang": ">=1.0",
-                "php": ">=8.3"
-            },
-            "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/cookie-consent.zip",
-            "sha256": "970037f760c7a6fdf70528b2e97a358ef25c64db9ec98577b73b042c9a3501be",
-            "size": 8718,
-            "changelog": "v1.1.0: CSS y JS del banner movidos a archivos estáticos del plugin; el head solo conserva la configuración mínima."
-        },
-        {
-            "slug": "security-headers-plus",
-            "name": "Security Headers Plus",
-            "type": "plugin",
-            "version": "1.0.0",
-            "summary": "CSP editable, Referrer-Policy, nosniff, redirección HTTPS y generador de snippet para HSTS, COOP y COEP.",
-            "requires": {
-                "bigbang": ">=1.0",
-                "php": ">=8.3"
-            },
-            "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/security-headers-plus.zip",
-            "sha256": "c4bbd524850b6d9fcaa03b84747581468a5314779a81f442fb4b42a3c7b2c76f",
-            "size": 6628,
-            "changelog": "Versión inicial: meta-CSP configurable, redirect HTTPS y snippet de servidor para HSTS, COOP y COEP."
-        },
-        {
-            "slug": "youtube",
-            "name": "BigBang Tube",
-            "type": "theme",
-            "version": "1.0.0",
-            "summary": "Tema hijo de default con barra superior, rail de navegación, chips de categorías y tarjetas con miniatura estilo parrilla de videos.",
-            "requires": {
-                "bigbang": ">=1.0",
-                "php": ">=8.3"
-            },
-            "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/themes/youtube.zip",
-            "sha256": "b3dcebe4314ebbe3cc38213e7a00efd7d9a3cba8546aa0a7fe29ca73c689663e",
-            "size": 15188,
-            "changelog": "Primera versión: home, vista de post con aside y perfil de canal, claro y oscuro."
-        },
-        {
-            "slug": "ad-slots",
-            "name": "Ad Slots",
-            "type": "mod",
-            "version": "1.0.0",
-            "summary": "Espacios publicitarios configurables en las barras laterales de home, posts y perfil, con enlaces rel=sponsored.",
-            "requires": {
-                "bigbang": ">=1.0",
-                "php": ">=8.3"
-            },
-            "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/mods/ad-slots.zip",
-            "sha256": "9a90cb098af47d09c1c9b36d3a499015008a26a9867980267338dda0055cf752",
-            "size": 4576,
-            "changelog": "Versión inicial: tres espacios publicitarios con URL, imagen y enlace sponsored, panel con CSRF."
-        },
-        {
-            "slug": "privacy-center",
-            "name": "Centro de Privacidad",
-            "type": "page",
-            "version": "1.0.0",
-            "summary": "Panel para exportar tus datos y solicitar el borrado de tu cuenta (RGPD).",
-            "requires": {
-                "bigbang": ">=1.0",
-                "php": ">=8.3"
-            },
-            "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/pages/privacy-center.zip",
-            "sha256": "f3653a483a28ef09889563f2761078564a5252970856df9ca43d79fe8f6118d1",
-            "size": 3971,
-            "changelog": "Versión inicial: panel de privacidad, exportación JSON de datos y solicitud de borrado de cuenta."
-        }
-    ]
+  "version": 1,
+  "updated_at": "2026-12-01T00:00:00Z",
+  "extensions": [
+    {
+      "slug": "seo-audit",
+      "name": "Auditor SEO",
+      "type": "plugin",
+      "version": "1.1.0",
+      "summary": "Auditor SEO que valida longitud, contexto, H1, idioma, viewport, datos estructurados e imágenes con alt, además de meta-tags y tarjetas sociales.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/seo-audit.zip",
+      "sha256": "c61cdbb8f356a8ab60ee0d232d2c4a201c7a4d32dd9638de8714abe0860b99c3",
+      "size": 8592,
+      "changelog": "v1.1.0: validación de calidad (title 50-60, descripción 150-160, H1, idioma, viewport, JSON-LD y alt), análisis de HTML pegado y panel sin cards anidadas."
+    },
+    {
+      "slug": "cookie-consent",
+      "name": "Consentimiento de cookies",
+      "type": "plugin",
+      "version": "1.1.0",
+      "summary": "Banner de consentimiento por categorías con panel de ajustes y evento bb:cookie-consent para scripts de terceros.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/cookie-consent.zip",
+      "sha256": "970037f760c7a6fdf70528b2e97a358ef25c64db9ec98577b73b042c9a3501be",
+      "size": 8718,
+      "changelog": "v1.1.0: CSS y JS del banner movidos a archivos estáticos del plugin; el head solo conserva la configuración mínima."
+    },
+    {
+      "slug": "security-headers-plus",
+      "name": "Security Headers Plus",
+      "type": "plugin",
+      "version": "1.0.0",
+      "summary": "CSP editable, Referrer-Policy, nosniff, redirección HTTPS y generador de snippet para HSTS, COOP y COEP.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/security-headers-plus.zip",
+      "sha256": "c4bbd524850b6d9fcaa03b84747581468a5314779a81f442fb4b42a3c7b2c76f",
+      "size": 6628,
+      "changelog": "Versión inicial: meta-CSP configurable, redirect HTTPS y snippet de servidor para HSTS, COOP y COEP."
+    },
+    {
+      "slug": "youtube",
+      "name": "BigBang Tube",
+      "type": "theme",
+      "version": "1.0.0",
+      "summary": "Tema hijo de default con barra superior, rail de navegación, chips de categorías y tarjetas con miniatura estilo parrilla de videos.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/themes/youtube.zip",
+      "sha256": "b3dcebe4314ebbe3cc38213e7a00efd7d9a3cba8546aa0a7fe29ca73c689663e",
+      "size": 15188,
+      "changelog": "Primera versión: home, vista de post con aside y perfil de canal, claro y oscuro."
+    },
+    {
+      "slug": "ad-slots",
+      "name": "Ad Slots",
+      "type": "mod",
+      "version": "1.0.0",
+      "summary": "Espacios publicitarios configurables en las barras laterales de home, posts y perfil, con enlaces rel=sponsored.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/mods/ad-slots.zip",
+      "sha256": "9a90cb098af47d09c1c9b36d3a499015008a26a9867980267338dda0055cf752",
+      "size": 4576,
+      "changelog": "Versión inicial: tres espacios publicitarios con URL, imagen y enlace sponsored, panel con CSRF."
+    },
+    {
+      "slug": "privacy-center",
+      "name": "Centro de Privacidad",
+      "type": "page",
+      "version": "1.1.0",
+      "summary": "Panel para exportar tus datos y solicitar el borrado de tu cuenta (RGPD), con enlace automático en el footer.",
+      "requires": {
+        "bigbang": ">=1.0",
+        "php": ">=8.3"
+      },
+      "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/pages/privacy-center.zip",
+      "sha256": "e0037ceeef253e72c08aac08fd0c812f8df0fe7f7de08576b7bffc09c3e0d71e",
+      "size": 5837,
+      "changelog": "v1.1.0: ruta /privacy-center separada de /privacy, enlace automatico en el footer via hook footer_links, diseno con cards y tabla lazy-creada, correcciones de render."
+    }
+  ]
 }
