@@ -6,16 +6,16 @@
       "slug": "seo-audit",
       "name": "Auditor SEO",
       "type": "plugin",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "summary": "Auditor SEO que valida longitud, contexto, H1, idioma, viewport, datos estructurados e imágenes con alt, además de meta-tags y tarjetas sociales.",
       "requires": {
         "bigbang": ">=1.0",
         "php": ">=8.3"
       },
       "zip": "https://raw.githubusercontent.com/DevBroken/bigbang-extends/main/plugins/seo-audit.zip",
-      "sha256": "c61cdbb8f356a8ab60ee0d232d2c4a201c7a4d32dd9638de8714abe0860b99c3",
-      "size": 8592,
-      "changelog": "v1.1.0: validación de calidad (title 50-60, descripción 150-160, H1, idioma, viewport, JSON-LD y alt), análisis de HTML pegado y panel sin cards anidadas."
+      "sha256": "489ad60ed096c7fadbbe84255987cfcefe073b14562e9232353323cb9733e1e0",
+      "size": 9107,
+      "changelog": "v1.2.0: la verificación de plantilla base renderiza el documento completo (sample.tpl extiende base-layout) y corrige el falso positivo de idioma ausente."
     },
     {
       "slug": "cookie-consent",

@@ -3,7 +3,7 @@
 Repositorio de extensiones distribuidas para [BigBang](https://github.com/DevBroken/BigBang): páginas, mods, plugins y themes instalables desde el panel de administración.
 
 ## Plugins/
- - Auditor SEO v1.1.0 (seo-audit.zip)
+ - Auditor SEO v1.2.0 (seo-audit.zip)
  - Consentimiento de cookies v1.1.0 (cookie-consent.zip)
  - Security Headers Plus v1.0.0 (security-headers-plus.zip)
  - JSON-LD Schema v1.0.0 (json-ld-schema.zip)
